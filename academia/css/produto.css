@@ -1,0 +1,46 @@
+
+
+.Tudo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 90%;
+    max-width: 1000vh;
+    margin-left: 20vh;
+}
+
+.card {
+    background-color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    color: black;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.card img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card p {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}

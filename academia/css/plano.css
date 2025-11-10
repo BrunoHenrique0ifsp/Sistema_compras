@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2eeee;
+  margin: 0;
+  padding: 0;
+}
+.prinPlano
+{
+  width: 110vh;
+  background-color: white;
+  margin-left: 50vh;
+    gap: 30px;
+  display: flex;
+  border-radius: 25px;
+}
+
+.plano-card {
+    background-color: #ff2e1f;
+    width: 25%;
+    height: 50vh;
+    padding: 20px;
+    border-radius: 25px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 1%;
+}
+
+.plano-card h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.plano-card p {
+    font-size: 14px;
+    margin: 5px 0 15px;
+}
+
+.plano-card .valor {
+    font-size: 26px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.plano-card button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.plano-card button:hover {
+    opacity: .8;
+}
